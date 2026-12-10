@@ -1,0 +1,23 @@
+{
+  "grants": [
+    [
+      "campus-office",
+      "operator",
+      1,
+      1,
+      1799980000,
+      1801000000
+    ]
+  ],
+  "events": [
+    [
+      "campus-office",
+      "operator",
+      1,
+      "grant",
+      1799980000,
+      1799980000,
+      1801000000
+    ]
+  ]
+}

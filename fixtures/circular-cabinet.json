@@ -1,0 +1,81 @@
+{
+  "circulars": [
+    [
+      "TRV-12",
+      "campus-office",
+      "Faculty trip claims",
+      "restricted"
+    ],
+    [
+      "HALL-7",
+      "facilities",
+      "Open hall reservation",
+      "campus"
+    ]
+  ],
+  "versions": [
+    [
+      "TRV-12",
+      1,
+      null,
+      1799980000,
+      1800100000,
+      "released"
+    ],
+    [
+      "HALL-7",
+      1,
+      null,
+      1799980000,
+      1800100000,
+      "released"
+    ]
+  ],
+  "clauses": [
+    [
+      "TRV-12",
+      1,
+      1,
+      "travel claim",
+      "staff",
+      "en",
+      "Submit your travel claim within ten working days of return."
+    ],
+    [
+      "TRV-12",
+      1,
+      2,
+      "travel approval",
+      "staff",
+      "en",
+      "Log travel approval before confirming your trip."
+    ],
+    [
+      "TRV-12",
+      1,
+      3,
+      "reimbursement voucher",
+      "staff",
+      "en",
+      "Attach a coded voucher for reimbursement."
+    ],
+    [
+      "HALL-7",
+      1,
+      1,
+      "hall booking",
+      "all",
+      "en",
+      "Hall booking closes before eight."
+    ],
+    [
+      "HALL-7",
+      1,
+      2,
+      "报告厅预约",
+      "student",
+      "zh",
+      "学生工作组须在开放日提前三天预约报告厅。"
+    ]
+  ]
+}
